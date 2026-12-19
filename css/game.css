@@ -100,3 +100,14 @@ html[data-lang="en"] .screen.hero .title { font-size: clamp(40px, 5.4vw, 72px); 
 @media (max-width: 760px) {
   .menu-home .menu-cta .neon-btn, .menu-home .menu-sec .neon-btn { min-width: 0; width: 100%; }
 }
+
+/* 2026-12-20 hero tagline overflow: long EN copy ran off the right edge on phones.
+   Clamp the brand column and tagline to the viewport so the text wraps instead. */
+#screen-start .menu-brand { max-width: 100%; }
+.screen.hero .tagline { max-width: min(400px, calc(100vw - 32px)); box-sizing: border-box; }
+
+/* 2026-12-20 TAGLINE-CLAMP-001: the kit renders .menu-brand .tagline as -webkit-box with
+   -webkit-line-clamp:3. In legacy box layout each <br>-separated chunk becomes an anonymous
+   flex item that stops wrapping and centres as one over-wide line (clipped mid-word with
+   trailing dots). Revert to normal block flow; the hero copy is short enough to stay 3 lines. */
+.menu-brand .tagline { display: block; -webkit-line-clamp: unset; overflow: visible; }

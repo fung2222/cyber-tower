@@ -3,7 +3,7 @@ import { i18n } from 'cyber-kit';
 i18n.add({
   'doc.title': ['霓虹堡壘 NEON BASTION · 3D 塔防', 'NEON BASTION · 3D tower defense'],
   title: ['霓虹堡壘', 'NEON BASTION'], titleEn: ['NEON BASTION', '霓虹堡壘'], subtitle: ['賽博塔防 · 無盡波數', 'CYBER TOWER DEFENSE · ENDLESS WAVES'],
-  tagline: ['病毒同無人機沿住數據通道衝向核心。<br>點擊發光格子起塔，點擊塔升級或出售。8 張香港地圖，再加永不完結嘅無盡模式！', 'Viruses and drones stream down the data path toward the core.<br>Tap a glowing pad to build, tap a tower to upgrade or sell. 8 Hong Kong maps plus an endless mode that never ends!'],
+  tagline: ['病毒同無人機沿住數據通道衝向核心。<br>點擊發光格子起塔，點擊塔升級或出售。8 張香港地圖，再加永不完結嘅無盡模式！', 'Viruses and drones stream down the path toward the core.<br>Tap a pad to build · tap a tower to upgrade or sell.'],
   campaign: ['戰役', 'CAMPAIGN'], campaignS: ['8 張地圖 · 星級評分', '8 MAPS · STAR RATINGS'], endless: ['無盡模式', 'ENDLESS'], endlessS: ['波數無限 · 衝最高分', 'NO FINAL WAVE · HIGH SCORE'],
   best: ['最高分', 'BEST'], bestWave: ['最遠波數', 'BEST WAVE'], starsTotal: ['星數', 'STARS'],
   touchHint: ['點格子起塔 · 點塔升級／出售 · 單手玩', 'Tap a pad to build · tap a tower to upgrade / sell · one thumb'],
